@@ -2,6 +2,6 @@ Welcome to the Arkitekts wiki!
 
 Diseño urls MQTT
 
-/resid/alerta/apertsospechosa</n>
-/resid/alerta/apertnopermitida
-/resid/alerta/puertaabierta
+.../resid/alerta/apertsospechosa
+.../resid/alerta/apertnopermitida
+.../resid/alerta/puertaabierta
