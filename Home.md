@@ -6,4 +6,5 @@ Diseño urls MQTT
 
 
   La seguridad de la unidad residencial se suscribe a /alerta/unidadresidencialid/#
-Los propietarios se suscriben a /alerta/unidadresidencialid/inmuebleid
+
+  Los propietarios se suscriben a /alerta/unidadresidencialid/inmuebleid
