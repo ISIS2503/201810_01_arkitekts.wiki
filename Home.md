@@ -2,6 +2,8 @@ Welcome to the Arkitekts wiki!
 
 Diseño urls MQTT
 
-*   /alerta/resid/apertsospechosa
-*   /alerta/resid/apertnopermitida
-*   /alerta/resid/puertaabierta
+*   /alerta/unidadresidencialid/inmuebleid
+
+
+La seguridad de la unidad residencial se suscribe a /alerta/unidadresidencialid/#
+Los propietarios se suscriben a /alerta/unidadresidencialid/inmuebleid
